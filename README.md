@@ -1,51 +1,26 @@
-![Tarun's Banner](./header.png)
+# Tarun Khandelwal
 
-## Hey there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> 🌳 🧗‍♂️ ⛰️ 💻 🇮🇳
+**Technical Lead · Full-stack engineering · Applied AI**
 
-I'm a **Frontend Engineer** and I'm passionate about learning new **technologies**.
+I build software from the interface to the systems behind it. My roots are in design and frontend engineering; today, I work across React, TypeScript, Node.js and infrastructure, helping teams take products from requirements to production.
 
-Always looking for a challenging new task with the opportunity to work with the latest technologies on challenging and diverse projects. 
+Currently a hands-on **Technical Lead at Spark18**, based in Udaipur, India. My work spans healthcare, life sciences, financial services and EV infrastructure, including client projects for ClaritasRx and JPMorgan Chase.
 
-I started my career as a web designer. I use to create User interfaces and branding. I use to convert those designs using HTML and JS. Slowly I realize that I was enjoying the coding part a lot and after getting in touch with React and Vue I completely shifted from being a designer to a Frontend developer. So mind works in both ways - designer and coder. 
+### Things I build
 
-I'm Indian and I'm currently living in **Udaipur, India** 🇮🇳 and actively participate in local and international community activities and events.
+I tend to build tools around problems I run into myself:
 
-I love to code :computer:, travel ⛰️ and learn new things.
+- **Dex** — a personal AI companion with memory and follow-through, so useful context and unfinished work don't disappear between conversations.
+- **TeamX** — a structured workflow for coding agents, with persistent tasks, clear acceptance criteria and human checkpoints.
+- **[Warden](https://github.com/Delwalt/warden)** — a self-hosted MCP gateway that gives AI agents access to tools without handing over unrestricted credentials or control. [Overview ↗](https://delwalt.github.io/warden/)
+- **[Fennec](https://github.com/Delwalt/fennec)** — a self-hosted voice layer for web applications, keeping speech infrastructure separate from application logic.
 
-## My stack is as follows ⚡
+### How I work
 
-* HTML, 
-* CSS, 
-* JavaScript, 
-* TypeScript, 
-* React, 
-* Next.js, 
-* React-Query,
-* Vue
+Hands-on implementation, close collaboration with product, and an eye for accessible interfaces, performance and maintainability. I also build AI-assisted development and verification tools where they make the work simpler.
 
-## Current situation ✨
+**Core tools:** TypeScript, React, Next.js, Node.js, PostgreSQL, Playwright, Docker and AWS.
 
-- 🔭 I'm currently working as a frontend lead @ <a href="https://gkmit.co/">GKMIT</a>
-- 🌱 I'm currently focusing to get better at testing 🧪 and web accessibility 🦽
+Away from the keyboard, I enjoy travel and time outdoors.
 
-## How to reach me 📫
-
-- E-mail: tarunkhandelwal@live.in
-- Linkedin: https://www.linkedin.com/in/khandelwaltarun/
-- Behance : https://www.behance.net/My_behance
-
-
-<!--
-**Delwalt/delwalt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/khandelwaltarun/) · [Email](mailto:tarunkhandelwaldel@gmail.com)
