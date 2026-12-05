@@ -4,7 +4,7 @@
 
 I build software from the interface to the systems behind it. My roots are in design and frontend engineering; today, I work across React, TypeScript, Node.js and infrastructure, helping teams take products from requirements to production.
 
-Currently a hands-on **Technical Lead at Spark18**, based in Udaipur, India. My work spans healthcare, life sciences, financial services and EV infrastructure, including client projects for ClaritasRx and JPMorgan Chase.
+Currently a hands-on **Technical Lead at Spark18**, based in Udaipur, India. My work spans healthcare, life sciences, financial services and EV infrastructure.
 
 ### Things I build
 
